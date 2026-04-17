@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guidelines Affiliate — Master List</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f9f8f6; color: #1a1a18; font-size: 14px; line-height: 1.5; padding: 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 20px; font-weight: 500; color: #1a1a18; margin-bottom: 4px; }
+  .subtitle { font-size: 13px; color: #888780; margin-bottom: 1.5rem; }
+  .metric-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 1.5rem; }
+  .metric { background: #fff; border: 0.5px solid #e0dfd8; border-radius: 10px; padding: 14px 16px; }
+  .metric-val { font-size: 24px; font-weight: 500; color: #1a1a18; }
+  .metric-lbl { font-size: 12px; color: #888780; margin-top: 2px; }
+  .section-label { font-size: 11px; font-weight: 500; color: #888780; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+  .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1rem; }
+  .pill { font-size: 12px; padding: 4px 13px; border-radius: 999px; border: 0.5px solid #d3d1c7; background: #fff; color: #5f5e5a; cursor: pointer; transition: all 0.15s; }
+  .pill:hover { border-color: #185FA5; color: #185FA5; }
+  .pill.active { background: #185FA5; border-color: #185FA5; color: #E6F1FB; }
+  .table-wrap { overflow-x: auto; background: #fff; border: 0.5px solid #e0dfd8; border-radius: 12px; margin-bottom: 1.5rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  thead th { font-size: 11px; font-weight: 500; color: #888780; text-align: left; padding: 10px 12px; border-bottom: 0.5px solid #e0dfd8; white-space: nowrap; }
+  tbody tr { border-bottom: 0.5px solid #f1f0ea; }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: #f9f8f6; }
+  tbody td { padding: 10px 12px; vertical-align: middle; }
+  .judul-text { color: #1a1a18; font-weight: 400; display: block; margin-bottom: 3px; }
+  .judul-url { color: #185FA5; text-decoration: none; font-size: 11px; word-break: break-all; }
+  .judul-url:hover { text-decoration: underline; }
+  .badge { display: inline-block; font-size: 11px; padding: 2px 9px; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+  .seg-s1 { background: #E6F1FB; color: #0C447C; }
+  .seg-s2 { background: #EEEDFE; color: #3C3489; }
+  .seg-s3 { background: #EAF3DE; color: #27500A; }
+  .layer-badge { background: #f1f0ea; color: #5f5e5a; }
+  .pri-high { background: #FAECE7; color: #712B13; }
+  .pri-med { background: #FAEEDA; color: #633806; }
+  .pri-low { background: #F1EFE8; color: #444441; }
+  .cluster-tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+  .divider { border: none; border-top: 0.5px solid #e0dfd8; margin: 1.5rem 0; }
+  .bar-section { background: #fff; border: 0.5px solid #e0dfd8; border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1rem; }
+  .bar-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .bar-row:last-child { margin-bottom: 0; }
+  .bar-label { font-size: 12px; color: #5f5e5a; width: 140px; flex-shrink: 0; text-align: right; }
+  .bar-track { flex: 1; height: 20px; background: #f1f0ea; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; display: flex; align-items: center; justify-content: flex-end; padding-right: 8px; font-size: 11px; font-weight: 500; color: #fff; }
+  .bar-count { font-size: 12px; color: #888780; width: 70px; flex-shrink: 0; }
+  .note { font-size: 12px; color: #5f5e5a; background: #f1f0ea; border-left: 3px solid #185FA5; padding: 10px 14px; border-radius: 0 8px 8px 0; }
+  .no-col { color: #b4b2a9; font-size: 12px; }
+  @media (max-width: 640px) {
+    body { padding: 1rem; }
+    .metric-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Guidelines Affiliate — Master List</h1>
+  <p class="subtitle">Accesstrade Article Library · Update April 2026 · Kategori: /blogs/guidelines-affiliate</p>
+
+  <div class="metric-row">
+    <div class="metric"><div class="metric-val">24</div><div class="metric-lbl">Total artikel</div></div>
+    <div class="metric"><div class="metric-val">17</div><div class="metric-lbl">HIGH priority</div></div>
+    <div class="metric"><div class="metric-val">4</div><div class="metric-lbl">Playbook aktif</div></div>
+    <div class="metric"><div class="metric-val">21%</div><div class="metric-lbl">Cluster AI terbesar</div></div>
+  </div>
+
+  <p class="section-label">Filter topik</p>
+  <div class="filter-row" id="filters">
+    <span class="pill active" data-cluster="all">Semua</span>
+    <span class="pill" data-cluster="Playbook">Playbook</span>
+    <span class="pill" data-cluster="Onboarding">Onboarding</span>
+    <span class="pill" data-cluster="Bank Konten">Bank Konten</span>
+    <span class="pill" data-cluster="AI Konten">AI Konten</span>
+    <span class="pill" data-cluster="Produksi">Produksi & Desain</span>
+    <span class="pill" data-cluster="SEO">SEO & Landing Page</span>
+    <span class="pill" data-cluster="Tools">Tools</span>
+    <span class="pill" data-cluster="Creator">Creator Wellness</span>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:36px;">#</th>
+          <th>Judul & URL</th>
+          <th style="width:65px;">Segmen</th>
+          <th style="width:55px;">Layer</th>
+          <th style="width:70px;">Prioritas</th>
+          <th style="width:120px;">Cluster</th>
+        </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+
+  <hr class="divider">
+
+  <p class="section-label" style="margin-bottom:12px;">Rasio per cluster</p>
+  <div class="bar-section">
+    <div id="chart-bars"></div>
+  </div>
+
+  <div class="note" style="margin-top:1rem;">⚠️ Potensi duplikat: /panduan-akses-bank-konten-accesstrade vs /panduan-download-bank-konten-accesstrade (di /insights) — pertimbangkan merge.</div>
+
+</div>
+
+<script>
+const data = [
+  { no:1, judul:"Mau Cuan dari Affiliate Marketing? Pelajari Langkahnya di Accesstrade", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-lengkap-affiliate-marketing", seg:"S1", layer:"EG", pri:"HIGH", cluster:"Onboarding" },
+  { no:2, judul:"Belajar Bikin Konten Affiliate Step by Step – Dari Keyword Sampai Konversi", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/belajar-bikin-konten-affiliate-step-by-step", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Onboarding" },
+  { no:3, judul:"Pelajari Semua Dasar On-Page SEO untuk Website Affiliate Kamu", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/pelajari-semua-dasar-on-page-seo-untuk-website-affiliate-kamu", seg:"S2", layer:"L2", pri:"MED", cluster:"SEO" },
+  { no:4, judul:"Panduan Creator TikTok di Accesstrade", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-creator-tiktok-di-accesstrade", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Onboarding" },
+  { no:5, judul:"Panduan Creator YouTube di Accesstrade", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-creator-youtube-di-accesstrade", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Onboarding" },
+  { no:6, judul:"Panduan Bisa Dapat Cuan di Instagram Tanpa Modal", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-bisa-dapat-cuan-di-instagram-tanpa-modal", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Onboarding" },
+  { no:7, judul:"Landing Pages Menghasilkan Konversi", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/landing-pages-menghasilkan-konversi", seg:"S2", layer:"L2", pri:"MED", cluster:"SEO" },
+  { no:8, judul:"Apakah Konten AI Bisa Dimonetisasi di YouTube?", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/monetisasi-konten-ai-youtube", seg:"S2", layer:"L2", pri:"MED", cluster:"AI Konten" },
+  { no:9, judul:"Apakah Konten AI Bisa Dimonetisasi di 2025?", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/apakah-konten-ai-bisa-dimonetisasi", seg:"S2", layer:"L2", pri:"MED", cluster:"AI Konten" },
+  { no:10, judul:"Cara Membuat Konten Menarik dengan AI", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/cara-membuat-konten-dengan-ai", seg:"S2", layer:"L2", pri:"MED", cluster:"AI Konten" },
+  { no:11, judul:"Creative Fatigue: Cara Mengatasi untuk Content Creator", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/creative-fatigue-pada-creator", seg:"S2", layer:"L2", pri:"MED", cluster:"Creator" },
+  { no:12, judul:"Langkah Buat Artikel dengan AI", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/langkah-buat-artikel-dengan-ai", seg:"S2", layer:"L2", pri:"MED", cluster:"AI Konten" },
+  { no:13, judul:"Tools Gratis untuk Buat Konten Affiliate", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/tools-gratis-untuk-buat-konten-affiliate", seg:"S2", layer:"L2", pri:"MED", cluster:"Tools" },
+  { no:14, judul:"Kurikulum Cuan: Strategi Promosi Bank Konten Accesstrade", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/kurikulum-cuan-promosi-bank-konten-accesstrade", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Bank Konten" },
+  { no:15, judul:"Panduan Lengkap Cara Mengakses dan Download Bank Konten di Dashboard Accesstrade", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-akses-bank-konten-accesstrade", seg:"S1", layer:"L1", pri:"HIGH", cluster:"Bank Konten" },
+  { no:16, judul:"Panduan Clipper Affiliate: Teknik Edit 'Unpolished' Video Bank Konten", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/panduan-edit-video-unpolished-reposter-affiliate", seg:"S2", layer:"L2", pri:"HIGH", cluster:"Bank Konten" },
+  { no:17, judul:"Playbook 1: Persiapan Dasar TikTok Affiliate Sebelum Kejar FYP", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/playbook-tiktok-affiliate-persiapan-dasar-fyp", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Playbook" },
+  { no:18, judul:"Playbook 2: Production Excellence – Produksi Konten Video Affiliate", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/playbook-2-production-excellence-produksi-konten-affiliate", seg:"S2", layer:"L2", pri:"HIGH", cluster:"Playbook" },
+  { no:19, judul:"Playbook FB Pro 1: Dari Migrasi Sampai Gajian Pertama", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/playbook-facebook-pro-pemula-migrasi-registrasi", seg:"S2", layer:"L1", pri:"HIGH", cluster:"Playbook" },
+  { no:20, judul:"Playbook FB Pro 2: Panduan Lengkap Mesin Produksi Konten", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/playbook-facebook-pro-fase-2-produksi-konten-affiliate", seg:"S2", layer:"L2", pri:"HIGH", cluster:"Playbook" },
+  { no:21, judul:"Buat Storytelling Review Produk di Facebook Pakai AI", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/buat-storytelling-review-produk-di-facebook-pakai-ai", seg:"S2", layer:"L2", pri:"MED", cluster:"AI Konten" },
+  { no:22, judul:"Cara Bikin Skrip Facebook Reels Affiliate Pakai AI", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/cara-bikin-skrip-facebook-reels-affiliate-pakai-ai", seg:"S2", layer:"L2", pri:"MED", cluster:"Produksi" },
+  { no:23, judul:"Tips Desain Konten Affiliate: Gak Perlu Estetik tapi Cuan Besar", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/tips-desain-konten-affiliate-gak-perlu-estetik-tapi-cuan-besar", seg:"S2", layer:"L2", pri:"MED", cluster:"Produksi" },
+  { no:24, judul:"Copywriting AI vs Manusia untuk Affiliate", url:"https://accesstrade.co.id/blogs/guidelines-affiliate/copywriting-ai-vs-manusia-affiliate", seg:"S2", layer:"L2", pri:"MED", cluster:"Produksi" },
+];
+
+const clusters = [
+  { name:"Playbook", count:4, color:"#185FA5", bg:"#E6F1FB", text:"#0C447C" },
+  { name:"Onboarding", count:5, color:"#534AB7", bg:"#EEEDFE", text:"#3C3489" },
+  { name:"Bank Konten", count:3, color:"#0F6E56", bg:"#E1F5EE", text:"#085041" },
+  { name:"AI Konten", count:5, color:"#854F0B", bg:"#FAEEDA", text:"#633806" },
+  { name:"Produksi", count:3, color:"#993C1D", bg:"#FAECE7", text:"#712B13" },
+  { name:"SEO", count:2, color:"#5F5E5A", bg:"#F1EFE8", text:"#444441" },
+  { name:"Tools", count:1, color:"#5F5E5A", bg:"#F1EFE8", text:"#444441" },
+  { name:"Creator", count:1, color:"#993556", bg:"#FBEAF0", text:"#72243E" },
+];
+
+const segClass = { S1:"seg-s1", S2:"seg-s2", S3:"seg-s3" };
+const priClass = { HIGH:"pri-high", MED:"pri-med", LOW:"pri-low" };
+const clusterStyle = Object.fromEntries(clusters.map(c => [c.name, `background:${c.bg};color:${c.text};`]));
+
+function renderTable(filter) {
+  const tbody = document.getElementById('table-body');
+  const rows = filter === 'all' ? data : data.filter(d => d.cluster === filter);
+  tbody.innerHTML = rows.map(d => `
+    <tr>
+      <td class="no-col">${d.no}</td>
+      <td><span class="judul-text">${d.judul}</span><a class="judul-url" href="${d.url}" target="_blank">${d.url}</a></td>
+      <td><span class="badge ${segClass[d.seg]}">${d.seg}</span></td>
+      <td><span class="badge layer-badge">${d.layer}</span></td>
+      <td><span class="badge ${priClass[d.pri]}">${d.pri}</span></td>
+      <td><span class="cluster-tag" style="${clusterStyle[d.cluster]||''}">${d.cluster}</span></td>
+    </tr>
+  `).join('');
+}
+
+function renderBars() {
+  const total = data.length;
+  document.getElementById('chart-bars').innerHTML = clusters.map(c => {
+    const pct = Math.round((c.count / total) * 100);
+    return `
+      <div class="bar-row">
+        <div class="bar-label">${c.name}</div>
+        <div class="bar-track">
+          <div class="bar-fill" style="width:${pct}%;background:${c.color};">${pct}%</div>
+        </div>
+        <div class="bar-count">${c.count} artikel</div>
+      </div>`;
+  }).join('');
+}
+
+document.getElementById('filters').addEventListener('click', e => {
+  if (!e.target.classList.contains('pill')) return;
+  document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+  e.target.classList.add('active');
+  renderTable(e.target.dataset.cluster);
+});
+
+renderTable('all');
+renderBars();
+</script>
+</body>
+</html>
